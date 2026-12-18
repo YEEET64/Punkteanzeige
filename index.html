@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11357e">
+  <title>Punkteanzeige</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="scoreboard">
+    <header class="page-header">
+      <p class="eyebrow">Punkteanzeige</p>
+      <h1>Wer liegt vorn?</h1>
+      <p class="instructions">Namen und Punktzahl anklicken, um sie direkt zu bearbeiten.</p>
+    </header>
+
+    <section class="players" aria-label="Punktestände der vier Personen">
+      <article class="player-card">
+        <label class="sr-only" for="name-1">Name Person 1</label>
+        <input class="player-name" id="name-1" type="text" value="Person 1" maxlength="24" autocomplete="off">
+        <label class="sr-only" for="score-1">Punktzahl Person 1</label>
+        <input class="player-score" id="score-1" type="number" min="0" step="1" value="0" inputmode="numeric">
+        <div class="score-controls">
+          <button class="score-button" type="button" data-change="1" aria-label="Punkt für Person 1 hinzufügen">+</button>
+          <span class="control-hint">Punktestand</span>
+          <button class="score-button" type="button" data-change="-1" aria-label="Punkt von Person 1 abziehen">−</button>
+        </div>
+      </article>
+
+      <article class="player-card">
+        <label class="sr-only" for="name-2">Name Person 2</label>
+        <input class="player-name" id="name-2" type="text" value="Person 2" maxlength="24" autocomplete="off">
+        <label class="sr-only" for="score-2">Punktzahl Person 2</label>
+        <input class="player-score" id="score-2" type="number" min="0" step="1" value="0" inputmode="numeric">
+        <div class="score-controls">
+          <button class="score-button" type="button" data-change="1" aria-label="Punkt für Person 2 hinzufügen">+</button>
+          <span class="control-hint">Punktestand</span>
+          <button class="score-button" type="button" data-change="-1" aria-label="Punkt von Person 2 abziehen">−</button>
+        </div>
+      </article>
+
+      <article class="player-card">
+        <label class="sr-only" for="name-3">Name Person 3</label>
+        <input class="player-name" id="name-3" type="text" value="Person 3" maxlength="24" autocomplete="off">
+        <label class="sr-only" for="score-3">Punktzahl Person 3</label>
+        <input class="player-score" id="score-3" type="number" min="0" step="1" value="0" inputmode="numeric">
+        <div class="score-controls">
+          <button class="score-button" type="button" data-change="1" aria-label="Punkt für Person 3 hinzufügen">+</button>
+          <span class="control-hint">Punktestand</span>
+          <button class="score-button" type="button" data-change="-1" aria-label="Punkt von Person 3 abziehen">−</button>
+        </div>
+      </article>
+
+      <article class="player-card">
+        <label class="sr-only" for="name-4">Name Person 4</label>
+        <input class="player-name" id="name-4" type="text" value="Person 4" maxlength="24" autocomplete="off">
+        <label class="sr-only" for="score-4">Punktzahl Person 4</label>
+        <input class="player-score" id="score-4" type="number" min="0" step="1" value="0" inputmode="numeric">
+        <div class="score-controls">
+          <button class="score-button" type="button" data-change="1" aria-label="Punkt für Person 4 hinzufügen">+</button>
+          <span class="control-hint">Punktestand</span>
+          <button class="score-button" type="button" data-change="-1" aria-label="Punkt von Person 4 abziehen">−</button>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
